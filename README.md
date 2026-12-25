@@ -6,4 +6,4 @@
 
 A funny yet eerily plausible one-line prediction about everyday human life in 2030. Running `main.py` writes the entry to `/output/entry.txt`.
 
-Entry text is unchanged from the sharpened one-liner commit.
+Entry text is unchanged; the entrypoint was rewritten in two passes and verified by running it.
